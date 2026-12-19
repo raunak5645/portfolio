@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #0b0e1d;
+  color: #e8eaf6;
+  margin: 0;
+  padding: 0 20px 40px;
+  line-height: 1.7;
+}
+
+nav {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo { font-size: 28px; font-weight: 800; }
+.logo span { color: #7c5cff; }
+
+nav a {
+  color: #b9bde0;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 22px;
+}
+nav a:hover { color: white; }
+
+header, section {
+  max-width: 900px;
+  margin: 0 auto 26px;
+  background: #141830;
+  border: 1px solid #232850;
+  padding: 40px;
+  border-radius: 22px;
+}
+
+header {
+  text-align: center;
+  background: radial-gradient(circle at top, #2a2f6b, #141830 65%);
+  padding: 60px 40px 44px;
+}
+
+.avatar {
+  width: 115px; height: 115px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b5bdb, #7c5cff);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 42px; font-weight: 800; letter-spacing: 2px;
+  box-shadow: 0 0 0 6px rgba(124,92,255,0.18), 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.hello { color: #7c5cff; font-weight: 600; margin: 10px 0 0; }
+h1 { font-size: 52px; margin: 4px 0; }
+h2 { font-size: 28px; margin-top: 0; color: white; }
+h2::after { content: ""; display: block; width: 56px; height: 4px; background: #7c5cff; border-radius: 4px; margin-top: 8px; }
+.mt { margin-top: 32px; }
+.tagline { font-size: 20px; margin: 6px 0; }
+.sub { color: #b9bde0; margin: 0 0 10px; }
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #3b5bdb, #7c5cff);
+  color: white; font-weight: 700; text-decoration: none;
+  padding: 13px 28px; border-radius: 30px; margin: 16px 6px 0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(124,92,255,0.35); }
+.btn.ghost { background: transparent; border: 2px solid #3b5bdb; }
+
+.stats {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 14px; margin-top: 42px;
+}
+.stats div { background: rgba(255,255,255,0.05); border: 1px solid #232850; border-radius: 16px; padding: 18px 8px; }
+.stats strong { display: block; font-size: 30px; color: #7c5cff; }
+.stats span { font-size: 13px; color: #b9bde0; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { background: #0f1226; border: 1px solid #232850; border-radius: 16px; padding: 22px; transition: transform 0.2s, border-color 0.2s; }
+.card:hover { transform: translateY(-4px); border-color: #7c5cff; }
+.card h3 { margin-top: 0; }
+.card p { color: #b9bde0; margin-bottom: 0; }
+
+.tags { list-style: none; padding: 0; margin: 0; }
+.tags li {
+  display: inline-block; background: #1d2148; color: #cfd6ff; font-weight: 600;
+  padding: 8px 16px; border-radius: 22px; margin: 5px; transition: all 0.2s;
+}
+.tags li:hover { background: #7c5cff; color: white; transform: translateY(-2px); cursor: pointer; }
+
+.project { background: #0f1226; border: 1px solid #232850; border-left: 5px solid #7c5cff; border-radius: 14px; padding: 20px 24px; margin-bottom: 14px; transition: transform 0.2s; }
+.project:hover { transform: translateY(-3px); }
+.project h3 { margin: 0 0 6px; }
+.project p { color: #b9bde0; margin: 0; }
+.tech { color: #7c5cff !important; font-size: 14px; font-weight: 600; margin-top: 8px !important; }
+
+.badge { background: #2a2f6b; color: #cfd6ff; font-size: 12px; padding: 3px 10px; border-radius: 12px; vertical-align: middle; }
+.badge.live { background: #0f5132; color: #a7f3c7; }
+
+.timeline div { border-left: 3px solid #232850; padding: 4px 0 18px 22px; position: relative; }
+.timeline div::before { content: ""; width: 13px; height: 13px; background: #7c5cff; border-radius: 50%; position: absolute; left: -8px; top: 8px; }
+.timeline strong { color: #7c5cff; }
+.timeline p { margin: 2px 0 0; color: #b9bde0; }
+
+.contact { text-align: center; }
+.contact h2::after { margin-left: auto; margin-right: auto; }
+footer { text-align: center; color: #7a7fa8; font-size: 14px; }
+
+@media (max-width: 640px) {
+  h1 { font-size: 36px; }
+  header, section { padding: 26px 20px; }
+  .grid { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  nav a { margin-left: 12px; font-size: 13px; }
+}
