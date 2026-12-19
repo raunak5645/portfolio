@@ -10,6 +10,12 @@
 </head>
 <body>
 
+  <div id="progress"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div id="glow"></div>
+
   <nav>
     <span class="logo">RK<span>.</span></span>
     <div>
@@ -26,39 +32,39 @@
     <p class="available"><span class="dot"></span> Open to internships & freelance work</p>
     <p class="hello">Hi, I'm</p>
     <h1>Raunak Kumar</h1>
-    <p class="tagline">BTech CSE Student building web projects & learning in public</p>
-    <p class="sub">IILM University, Greater Noida · Python · C · HTML/CSS · Git & GitHub</p>
+    <p class="tagline">I build <span id="typed"></span><span class="cursor">|</span></p>
+    <p class="sub">BTech CSE @ IILM University, Greater Noida · Python · C · HTML/CSS · Git & GitHub</p>
     <div>
       <a class="btn" href="#projects">View My Projects</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/raunak-kumar-17a40b3b9/" target="_blank">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/raunak5645" target="_blank">GitHub</a>
     </div>
     <div class="stats">
-      <div><strong>1st</strong><span>Year CSE</span></div>
-      <div><strong>2</strong><span>Google Certifications</span></div>
-      <div><strong>3</strong><span>Projects in Progress</span></div>
-      <div><strong>20</strong><span>Day Build Challenge</span></div>
+      <div><strong><span class="count" data-count="1">0</span>st</strong><span>Year CSE</span></div>
+      <div><strong class="count" data-count="2">0</strong><span>Google Certifications</span></div>
+      <div><strong class="count" data-count="3">0</strong><span>Projects in Progress</span></div>
+      <div><strong class="count" data-count="20">0</strong><span>Day Build Challenge</span></div>
     </div>
   </header>
 
-  <section id="about">
+  <section id="about" class="reveal">
     <h2>About Me</h2>
     <p>I'm Raunak Kumar, a first-year BTech Computer Science student at IILM University, Greater Noida. I'm building my foundation in programming and web development with Python, C, HTML, CSS, Git, and GitHub.</p>
     <p>I learn best by building. Right now I'm using my semester break for a 20-day challenge: ship three real projects, improve my skills every day, and start taking on internship and freelance work. I'm also exploring Generative AI and cloud computing through Google certifications.</p>
     <p>If you're a student, startup, or small business looking for someone curious, consistent, and eager to learn by doing — let's connect.</p>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>What I Can Do</h2>
     <div class="grid">
-      <div class="card"><h3>🌐 Landing Pages</h3><p>Clean, mobile-friendly one-page websites for shops, cafes, coaches, and small businesses.</p></div>
-      <div class="card"><h3>👤 Portfolio Websites</h3><p>Personal portfolio sites for students and freelancers to showcase skills and projects.</p></div>
-      <div class="card"><h3>🐍 Python Tools</h3><p>Small Python programs and automation scripts for everyday student problems.</p></div>
-      <div class="card"><h3>🔎 Research & Data</h3><p>Online research, data entry, and organised documentation with attention to detail.</p></div>
+      <div class="card tilt"><h3>🌐 Landing Pages</h3><p>Clean, mobile-friendly one-page websites for shops, cafes, coaches, and small businesses.</p></div>
+      <div class="card tilt"><h3>👤 Portfolio Websites</h3><p>Personal portfolio sites for students and freelancers to showcase skills and projects.</p></div>
+      <div class="card tilt"><h3>🐍 Python Tools</h3><p>Small Python programs and automation scripts for everyday student problems.</p></div>
+      <div class="card tilt"><h3>🔎 Research & Data</h3><p>Online research, data entry, and organised documentation with attention to detail.</p></div>
     </div>
   </section>
 
-  <section id="skills">
+  <section id="skills" class="reveal">
     <h2>Skills</h2>
     <ul class="tags">
       <li>Python</li><li>C</li><li>HTML</li><li>CSS</li><li>Git</li><li>GitHub</li>
@@ -71,30 +77,30 @@
     </ul>
   </section>
 
-  <section id="projects">
+  <section id="projects" class="reveal">
     <h2>Projects</h2>
-    <div class="project">
+    <div class="project tilt">
       <h3>Personal Portfolio Website <span class="badge live">Live</span></h3>
-      <p>This website — designed and built with HTML & CSS during my semester break. Responsive layout, dark theme, and project showcase.</p>
-      <p class="tech">HTML · CSS · GitHub Pages</p>
+      <p>This website — designed and built with HTML, CSS & JavaScript during my semester break. Animated, responsive, dark theme.</p>
+      <p class="tech">HTML · CSS · JavaScript · GitHub Pages</p>
       <div class="project-links">
         <a href="https://raunak5645.github.io/portfolio/" target="_blank">View Live →</a>
         <a href="https://github.com/raunak5645/portfolio" target="_blank">View Code →</a>
       </div>
     </div>
-    <div class="project">
+    <div class="project tilt">
       <h3>Local Business Landing Page <span class="badge">In Progress</span></h3>
       <p>A sample website for a local business with services, timings, and a WhatsApp contact button — built to pitch to real clients.</p>
       <p class="tech">HTML · CSS · JavaScript</p>
     </div>
-    <div class="project">
+    <div class="project tilt">
       <h3>Python Expense Tracker <span class="badge">Coming Soon</span></h3>
       <p>A Python tool for students to track daily expenses, view category-wise totals, and see monthly summaries.</p>
       <p class="tech">Python · File Handling</p>
     </div>
   </section>
 
-  <section id="journey">
+  <section id="journey" class="reveal">
     <h2>My Journey</h2>
     <div class="timeline">
       <div><strong>2026</strong><p>Started BTech CSE at IILM University, Greater Noida</p></div>
@@ -104,23 +110,14 @@
     </div>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>Education</h2>
-    <div class="project">
-      <h3>IILM University, Greater Noida</h3>
-      <p>BTech in Computer Science Engineering · 2026 – Present</p>
-    </div>
-    <div class="project">
-      <h3>Evergreen Public School, New Delhi</h3>
-      <p>Senior Secondary Education, Science · 2024 – 2026</p>
-    </div>
-    <div class="project">
-      <h3>Delhi Public School, Ara</h3>
-      <p>Secondary Education</p>
-    </div>
+    <div class="project"><h3>IILM University, Greater Noida</h3><p>BTech in Computer Science Engineering · 2026 – Present</p></div>
+    <div class="project"><h3>Evergreen Public School, New Delhi</h3><p>Senior Secondary, Science · 2024 – 2026</p></div>
+    <div class="project"><h3>Delhi Public School, Ara</h3><p>Secondary Education</p></div>
   </section>
 
-  <section id="contact" class="contact">
+  <section id="contact" class="contact reveal">
     <h2>Let's Work Together</h2>
     <p>I'm open to internships, freelance projects, and collaborating with fellow students. The fastest way to reach me is LinkedIn.</p>
     <a class="btn" href="https://www.linkedin.com/in/raunak-kumar-17a40b3b9/" target="_blank">Message Me on LinkedIn</a>
@@ -128,9 +125,62 @@
   </section>
 
   <footer>
-    <p>© 2026 Raunak Kumar · Designed & built with HTML & CSS</p>
+    <p>© 2026 Raunak Kumar · Designed & built with HTML, CSS & JavaScript</p>
     <p><a href="https://www.linkedin.com/in/raunak-kumar-17a40b3b9/" target="_blank">LinkedIn</a> · <a href="https://github.com/raunak5645" target="_blank">GitHub</a></p>
   </footer>
 
+<script>
+// Typing effect
+const roles = ["web experiences.", "landing pages.", "portfolio websites.", "Python tools.", "in public, every day."];
+let r = 0, c = 0, deleting = false;
+const typed = document.getElementById('typed');
+function type() {
+  const word = roles[r];
+  typed.textContent = word.slice(0, c);
+  if (!deleting && c < word.length) { c++; setTimeout(type, 75); }
+  else if (!deleting) { deleting = true; setTimeout(type, 1500); }
+  else if (c > 0) { c--; setTimeout(type, 40); }
+  else { deleting = false; r = (r + 1) % roles.length; setTimeout(type, 300); }
+}
+type();
+
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Animated counters
+document.querySelectorAll('.count').forEach(el => {
+  const target = +el.dataset.count; let n = 0;
+  const step = () => { n++; el.textContent = n; if (n < target) setTimeout(step, 60); };
+  step();
+});
+
+// Scroll progress bar
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+  document.getElementById('progress').style.width = pct + '%';
+});
+
+// Mouse glow + card tilt (desktop only)
+if (window.matchMedia('(pointer: fine)').matches) {
+  const glow = document.getElementById('glow');
+  window.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+  document.querySelectorAll('.tilt').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = `perspective(700px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-3px)`;
+    });
+    card.addEventListener('mouseleave', () => card.style.transform = '');
+  });
+}
+</script>
 </body>
 </html>
